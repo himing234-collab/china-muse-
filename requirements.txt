@@ -1,0 +1,13 @@
+# Python packages for the scripts in china-v4/ and china-v5-claude/.
+# Pinned to the versions on the author's machine on 2026-12-04 (Python 3.11, macOS);
+# the package's import and cadence checks ran with them.
+# If pip cannot install a pin on your platform, loosen it (for example numpy>=2.4).
+# Not installed by pip: ffmpeg (the author used 9.0.2) and Blender 5.1.2,
+# which runs blender/*.py with its own bpy.
+numpy==2.4.4
+opencv-python==5.0.0.93
+pillow==12.2.0
+scipy==1.17.1
+librosa==0.11.0         # audio analysis and the score scripts
+matplotlib==3.10.8      # audio/v11/arc.py plots
+rembg[cpu]==2.0.76      # only V5b's drummer cut-out (v5b.py, imported lazily); V9.15 does not use it. Downloads its u2net model on first use

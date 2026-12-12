@@ -1,0 +1,27 @@
+# GitHub shows this as "Cite this repository". `license:` names only the code
+# licence: CFF reads a list of licences as either-or. Prompts and docs are
+# CC BY 4.0 and the film is CC BY-NC 4.0; see the README.
+cff-version: 1.2.0
+message: "If you use or adapt this work, please credit zahT3 and cite it as below."
+title: "China: code, prompts and tutorial for a 24-second film"
+type: software
+authors:
+  - alias: zahT3
+repository-code: "https://github.com/zahT3/china"
+license: MIT
+version: "V9.15"
+date-released: "2026-12-04"
+abstract: >-
+  Code, generation prompts, working notes and a Chinese tutorial for "China",
+  a 24-second film by zahT3 in which the arc in every shot crests on one line
+  at 50.5% of the frame height. Versions V5 to V9.15 were made by zahT3
+  directing Claude Code; the title lettering (china-v4/lettering.py) was
+  written by Codex for V4.
+keywords:
+  - short film
+  - match cut
+  - Claude Code
+  - Seedream
+  - Seedance
+  - Lyria
+  - Blender

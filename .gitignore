@@ -1,0 +1,58 @@
+# Media and records the scripts generate, download or render. None of it is in the
+# repository (see EXCLUDED.md); these rules keep regenerated files out of commits.
+# Rules are scoped to the code folders so images under docs/ can still be committed.
+/china-v4/**/*.png
+/china-v4/**/*.mp4
+/china-v4/**/*.wav
+/china-v5-claude/**/*.png
+/china-v5-claude/**/*.jpg
+/china-v5-claude/**/*.jpeg
+/china-v5-claude/**/*.webp
+/china-v5-claude/**/*.mp4
+/china-v5-claude/**/*.mov
+/china-v5-claude/**/*.wav
+/china-v5-claude/**/*.mp3
+/china-v5-claude/**/*.npy
+/china-v5-claude/**/*.blend
+/china-v5-claude/**/*.blend1
+
+# Output folders
+/china-v5-claude/out/
+/china-v5-claude/study/
+/china-v5-claude/review/
+/china-v5-claude/dl/
+/china-v5-claude/plates6/
+/china-v5-claude/plates9/
+/china-v5-claude/gen/*/
+/china-v5-claude/blender/*/
+/china-v5-claude/audio/making-of/
+/china-v5-claude/audio/v10-analysis/
+/china-v5-claude/audio/v10/gen/
+/china-v5-claude/audio/v11/gen/
+/china-v5-claude/audio/v11/buses/
+/china-v5-claude/audio/v11/arc/
+
+# Per-run records: shot tables, measurements, cue lists, call logs and spending ledgers
+/china-v5-claude/timeline*.json
+/china-v5-claude/analysis/*.json
+/china-v5-claude/audio/*.json
+/china-v5-claude/audio/v10/*.json
+*.log
+*.out
+*.jsonl
+
+# Python and macOS
+__pycache__/
+*.pyc
+.DS_Store
+
+# Keys stay in environment variables, never in files
+.env
+.env.*
+
+# Keep lightweight Muse edit parameters tracked while ignoring heavy generated video/audio binaries
+!/china-v5-claude/gen/video/
+/china-v5-claude/gen/video/*
+!/china-v5-claude/gen/video/inp.json
+!/china-v5-claude/gen/video/stab_r1.json
+/china-v5-claude/audio/out/

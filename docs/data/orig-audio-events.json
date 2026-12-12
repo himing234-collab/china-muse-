@@ -1,0 +1,2594 @@
+{
+  "fps": 24,
+  "duration_s": 24.0,
+  "audio": {
+    "file": "study/orig-audio.wav",
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  "method": {
+    "onset": "librosa onset_strength per low<150Hz / mid150-2000Hz / high>2000Hz; hop=200; local RMS jump>=6dB and band-normalized strength>=0.35; 45ms intra-band merge, 30ms cross-band merge",
+    "rms_window": "24 fps non-overlapping 2000-sample blocks",
+    "strength": "band peak / 99.5 percentile, capped 0..1"
+  },
+  "tempo": {
+    "global_bpm": 115.97938144329896,
+    "segments": [
+      {
+        "range": "0–15.75s",
+        "bpm": 115.97938144329896
+      },
+      {
+        "range": "15.75–17.683s",
+        "bpm": 123.62637362637362
+      },
+      {
+        "range": "17.683–19.875s",
+        "bpm": 137.1951219512195
+      },
+      {
+        "range": "title tail",
+        "bpm": 126.40449438202248
+      }
+    ]
+  },
+  "events": [
+    {
+      "t": 0.2583,
+      "frame": 6,
+      "shot": 1,
+      "band": "mid",
+      "strength": 1.0,
+      "rms_jump_db": 27.88,
+      "near_cut": false
+    },
+    {
+      "t": 0.3125,
+      "frame": 8,
+      "shot": 1,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 20.61,
+      "near_cut": false
+    },
+    {
+      "t": 2.3208,
+      "frame": 56,
+      "shot": 2,
+      "band": "low",
+      "strength": 1.0,
+      "rms_jump_db": 19.74,
+      "near_cut": true
+    },
+    {
+      "t": 3.3375,
+      "frame": 80,
+      "shot": 3,
+      "band": "mid",
+      "strength": 0.935,
+      "rms_jump_db": 13.28,
+      "near_cut": true
+    },
+    {
+      "t": 3.4,
+      "frame": 82,
+      "shot": 3,
+      "band": "high",
+      "strength": 0.628,
+      "rms_jump_db": 11.36,
+      "near_cut": false
+    },
+    {
+      "t": 3.8625,
+      "frame": 93,
+      "shot": 3,
+      "band": "low",
+      "strength": 0.493,
+      "rms_jump_db": 11.58,
+      "near_cut": false
+    },
+    {
+      "t": 4.1167,
+      "frame": 99,
+      "shot": 3,
+      "band": "low",
+      "strength": 0.565,
+      "rms_jump_db": 7.94,
+      "near_cut": false
+    },
+    {
+      "t": 4.3875,
+      "frame": 105,
+      "shot": 4,
+      "band": "low",
+      "strength": 0.617,
+      "rms_jump_db": 16.19,
+      "near_cut": true
+    },
+    {
+      "t": 4.4458,
+      "frame": 107,
+      "shot": 4,
+      "band": "high",
+      "strength": 0.35,
+      "rms_jump_db": 6.35,
+      "near_cut": false
+    },
+    {
+      "t": 5.0375,
+      "frame": 121,
+      "shot": 4,
+      "band": "low",
+      "strength": 0.41,
+      "rms_jump_db": 8.39,
+      "near_cut": false
+    },
+    {
+      "t": 5.6708,
+      "frame": 136,
+      "shot": 5,
+      "band": "low",
+      "strength": 0.404,
+      "rms_jump_db": 6.23,
+      "near_cut": false
+    },
+    {
+      "t": 5.9125,
+      "frame": 142,
+      "shot": 5,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 16.81,
+      "near_cut": false
+    },
+    {
+      "t": 6.4542,
+      "frame": 155,
+      "shot": 6,
+      "band": "low",
+      "strength": 0.912,
+      "rms_jump_db": 16.61,
+      "near_cut": true
+    },
+    {
+      "t": 7.0833,
+      "frame": 170,
+      "shot": 7,
+      "band": "low",
+      "strength": 0.619,
+      "rms_jump_db": 6.71,
+      "near_cut": false
+    },
+    {
+      "t": 7.4833,
+      "frame": 180,
+      "shot": 8,
+      "band": "mid",
+      "strength": 0.926,
+      "rms_jump_db": 8.65,
+      "near_cut": true
+    },
+    {
+      "t": 8.5208,
+      "frame": 204,
+      "shot": 10,
+      "band": "low",
+      "strength": 1.0,
+      "rms_jump_db": 16.08,
+      "near_cut": true
+    },
+    {
+      "t": 9.025,
+      "frame": 217,
+      "shot": 11,
+      "band": "mid",
+      "strength": 0.719,
+      "rms_jump_db": 11.35,
+      "near_cut": true
+    },
+    {
+      "t": 9.5333,
+      "frame": 229,
+      "shot": 12,
+      "band": "mid",
+      "strength": 1.0,
+      "rms_jump_db": 18.23,
+      "near_cut": true
+    },
+    {
+      "t": 10.9208,
+      "frame": 262,
+      "shot": 14,
+      "band": "low",
+      "strength": 0.388,
+      "rms_jump_db": 7.03,
+      "near_cut": false
+    },
+    {
+      "t": 11.0833,
+      "frame": 266,
+      "shot": 15,
+      "band": "high",
+      "strength": 0.534,
+      "rms_jump_db": 13.16,
+      "near_cut": true
+    },
+    {
+      "t": 11.6,
+      "frame": 278,
+      "shot": 15,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 15.0,
+      "near_cut": true
+    },
+    {
+      "t": 11.9625,
+      "frame": 287,
+      "shot": 16,
+      "band": "low",
+      "strength": 0.504,
+      "rms_jump_db": 6.18,
+      "near_cut": false
+    },
+    {
+      "t": 12.1167,
+      "frame": 291,
+      "shot": 16,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 17.06,
+      "near_cut": false
+    },
+    {
+      "t": 12.5292,
+      "frame": 301,
+      "shot": 16,
+      "band": "low",
+      "strength": 0.46,
+      "rms_jump_db": 8.09,
+      "near_cut": false
+    },
+    {
+      "t": 12.6292,
+      "frame": 303,
+      "shot": 17,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 26.45,
+      "near_cut": true
+    },
+    {
+      "t": 12.95,
+      "frame": 311,
+      "shot": 17,
+      "band": "low",
+      "strength": 0.514,
+      "rms_jump_db": 8.92,
+      "near_cut": false
+    },
+    {
+      "t": 13.0583,
+      "frame": 313,
+      "shot": 17,
+      "band": "low",
+      "strength": 0.526,
+      "rms_jump_db": 8.02,
+      "near_cut": false
+    },
+    {
+      "t": 13.1583,
+      "frame": 316,
+      "shot": 18,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 24.33,
+      "near_cut": true
+    },
+    {
+      "t": 13.4292,
+      "frame": 322,
+      "shot": 19,
+      "band": "mid",
+      "strength": 1.0,
+      "rms_jump_db": 10.49,
+      "near_cut": true
+    },
+    {
+      "t": 13.6625,
+      "frame": 328,
+      "shot": 20,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 27.22,
+      "near_cut": true
+    },
+    {
+      "t": 14.2042,
+      "frame": 341,
+      "shot": 20,
+      "band": "low",
+      "strength": 0.812,
+      "rms_jump_db": 9.27,
+      "near_cut": false
+    },
+    {
+      "t": 14.25,
+      "frame": 342,
+      "shot": 20,
+      "band": "low",
+      "strength": 0.768,
+      "rms_jump_db": 9.43,
+      "near_cut": false
+    },
+    {
+      "t": 14.6917,
+      "frame": 353,
+      "shot": 21,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 9.86,
+      "near_cut": true
+    },
+    {
+      "t": 14.9667,
+      "frame": 359,
+      "shot": 21,
+      "band": "low",
+      "strength": 0.435,
+      "rms_jump_db": 8.81,
+      "near_cut": false
+    },
+    {
+      "t": 15.2292,
+      "frame": 366,
+      "shot": 22,
+      "band": "mid",
+      "strength": 0.897,
+      "rms_jump_db": 9.65,
+      "near_cut": true
+    },
+    {
+      "t": 15.7375,
+      "frame": 378,
+      "shot": 23,
+      "band": "high",
+      "strength": 0.785,
+      "rms_jump_db": 16.11,
+      "near_cut": false
+    },
+    {
+      "t": 15.7708,
+      "frame": 378,
+      "shot": 23,
+      "band": "low",
+      "strength": 1.0,
+      "rms_jump_db": 10.96,
+      "near_cut": false
+    },
+    {
+      "t": 16.2375,
+      "frame": 390,
+      "shot": 24,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 17.94,
+      "near_cut": true
+    },
+    {
+      "t": 16.4875,
+      "frame": 396,
+      "shot": 24,
+      "band": "mid",
+      "strength": 1.0,
+      "rms_jump_db": 7.51,
+      "near_cut": false
+    },
+    {
+      "t": 16.6333,
+      "frame": 399,
+      "shot": 24,
+      "band": "low",
+      "strength": 0.43,
+      "rms_jump_db": 7.8,
+      "near_cut": false
+    },
+    {
+      "t": 16.7208,
+      "frame": 401,
+      "shot": 25,
+      "band": "high",
+      "strength": 0.999,
+      "rms_jump_db": 15.49,
+      "near_cut": true
+    },
+    {
+      "t": 16.9583,
+      "frame": 407,
+      "shot": 25,
+      "band": "low",
+      "strength": 0.539,
+      "rms_jump_db": 7.79,
+      "near_cut": false
+    },
+    {
+      "t": 17.1958,
+      "frame": 413,
+      "shot": 26,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 9.65,
+      "near_cut": true
+    },
+    {
+      "t": 17.6875,
+      "frame": 424,
+      "shot": 27,
+      "band": "low",
+      "strength": 0.72,
+      "rms_jump_db": 6.86,
+      "near_cut": true
+    },
+    {
+      "t": 17.9125,
+      "frame": 430,
+      "shot": 28,
+      "band": "high",
+      "strength": 0.648,
+      "rms_jump_db": 14.17,
+      "near_cut": true
+    },
+    {
+      "t": 18.1333,
+      "frame": 435,
+      "shot": 29,
+      "band": "high",
+      "strength": 0.958,
+      "rms_jump_db": 10.11,
+      "near_cut": true
+    },
+    {
+      "t": 18.35,
+      "frame": 440,
+      "shot": 30,
+      "band": "high",
+      "strength": 0.639,
+      "rms_jump_db": 11.83,
+      "near_cut": true
+    },
+    {
+      "t": 18.5708,
+      "frame": 446,
+      "shot": 31,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 15.48,
+      "near_cut": true
+    },
+    {
+      "t": 19.0083,
+      "frame": 456,
+      "shot": 33,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 11.17,
+      "near_cut": true
+    },
+    {
+      "t": 19.2292,
+      "frame": 462,
+      "shot": 34,
+      "band": "high",
+      "strength": 0.668,
+      "rms_jump_db": 6.55,
+      "near_cut": true
+    },
+    {
+      "t": 19.45,
+      "frame": 467,
+      "shot": 35,
+      "band": "mid",
+      "strength": 1.0,
+      "rms_jump_db": 6.8,
+      "near_cut": true
+    },
+    {
+      "t": 19.6667,
+      "frame": 472,
+      "shot": 35,
+      "band": "high",
+      "strength": 0.831,
+      "rms_jump_db": 15.9,
+      "near_cut": false
+    },
+    {
+      "t": 19.8792,
+      "frame": 477,
+      "shot": 36,
+      "band": "low",
+      "strength": 1.0,
+      "rms_jump_db": 11.24,
+      "near_cut": true
+    },
+    {
+      "t": 19.9292,
+      "frame": 478,
+      "shot": 36,
+      "band": "high",
+      "strength": 1.0,
+      "rms_jump_db": 16.89,
+      "near_cut": true
+    },
+    {
+      "t": 21.8,
+      "frame": 523,
+      "shot": 36,
+      "band": "low",
+      "strength": 0.631,
+      "rms_jump_db": 7.38,
+      "near_cut": false
+    },
+    {
+      "t": 21.925,
+      "frame": 526,
+      "shot": 36,
+      "band": "low",
+      "strength": 0.371,
+      "rms_jump_db": 6.66,
+      "near_cut": false
+    }
+  ],
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 55,
+      "frames": 55,
+      "rms_db": -27.9,
+      "peak_db": -14.89,
+      "onsets": 2,
+      "impact": "hit",
+      "event_frames": [
+        6,
+        8
+      ]
+    },
+    {
+      "shot": 2,
+      "start": 55,
+      "end": 80,
+      "frames": 25,
+      "rms_db": -23.79,
+      "peak_db": -9.66,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        56
+      ]
+    },
+    {
+      "shot": 3,
+      "start": 80,
+      "end": 105,
+      "frames": 25,
+      "rms_db": -20.93,
+      "peak_db": -8.16,
+      "onsets": 4,
+      "impact": "hit",
+      "event_frames": [
+        80,
+        82,
+        93,
+        99
+      ]
+    },
+    {
+      "shot": 4,
+      "start": 105,
+      "end": 130,
+      "frames": 25,
+      "rms_db": -19.46,
+      "peak_db": -6.05,
+      "onsets": 3,
+      "impact": "hit",
+      "event_frames": [
+        105,
+        107,
+        121
+      ]
+    },
+    {
+      "shot": 5,
+      "start": 130,
+      "end": 155,
+      "frames": 25,
+      "rms_db": -20.11,
+      "peak_db": -4.16,
+      "onsets": 2,
+      "impact": "hit",
+      "event_frames": [
+        136,
+        142
+      ]
+    },
+    {
+      "shot": 6,
+      "start": 155,
+      "end": 167,
+      "frames": 12,
+      "rms_db": -20.88,
+      "peak_db": -8.49,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        155
+      ]
+    },
+    {
+      "shot": 7,
+      "start": 167,
+      "end": 179,
+      "frames": 12,
+      "rms_db": -25.86,
+      "peak_db": -14.48,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        170
+      ]
+    },
+    {
+      "shot": 8,
+      "start": 179,
+      "end": 191,
+      "frames": 12,
+      "rms_db": -17.39,
+      "peak_db": -4.96,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        180
+      ]
+    },
+    {
+      "shot": 9,
+      "start": 191,
+      "end": 204,
+      "frames": 13,
+      "rms_db": -24.01,
+      "peak_db": -9.36,
+      "onsets": 0,
+      "impact": "weak",
+      "event_frames": []
+    },
+    {
+      "shot": 10,
+      "start": 204,
+      "end": 216,
+      "frames": 12,
+      "rms_db": -19.76,
+      "peak_db": -7.45,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        204
+      ]
+    },
+    {
+      "shot": 11,
+      "start": 216,
+      "end": 229,
+      "frames": 13,
+      "rms_db": -24.66,
+      "peak_db": -5.49,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        217
+      ]
+    },
+    {
+      "shot": 12,
+      "start": 229,
+      "end": 241,
+      "frames": 12,
+      "rms_db": -14.85,
+      "peak_db": -3.89,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        229
+      ]
+    },
+    {
+      "shot": 13,
+      "start": 241,
+      "end": 254,
+      "frames": 13,
+      "rms_db": -18.07,
+      "peak_db": -5.62,
+      "onsets": 0,
+      "impact": "quiet",
+      "event_frames": []
+    },
+    {
+      "shot": 14,
+      "start": 254,
+      "end": 266,
+      "frames": 12,
+      "rms_db": -12.74,
+      "peak_db": -3.41,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        262
+      ]
+    },
+    {
+      "shot": 15,
+      "start": 266,
+      "end": 279,
+      "frames": 13,
+      "rms_db": -17.8,
+      "peak_db": -4.3,
+      "onsets": 2,
+      "impact": "hit",
+      "event_frames": [
+        266,
+        278
+      ]
+    },
+    {
+      "shot": 16,
+      "start": 279,
+      "end": 303,
+      "frames": 24,
+      "rms_db": -19.17,
+      "peak_db": -4.36,
+      "onsets": 3,
+      "impact": "hit",
+      "event_frames": [
+        287,
+        291,
+        301
+      ]
+    },
+    {
+      "shot": 17,
+      "start": 303,
+      "end": 316,
+      "frames": 13,
+      "rms_db": -20.45,
+      "peak_db": -7.14,
+      "onsets": 3,
+      "impact": "hit",
+      "event_frames": [
+        303,
+        311,
+        313
+      ]
+    },
+    {
+      "shot": 18,
+      "start": 316,
+      "end": 322,
+      "frames": 6,
+      "rms_db": -22.64,
+      "peak_db": -9.55,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        316
+      ]
+    },
+    {
+      "shot": 19,
+      "start": 322,
+      "end": 328,
+      "frames": 6,
+      "rms_db": -21.28,
+      "peak_db": -7.65,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        322
+      ]
+    },
+    {
+      "shot": 20,
+      "start": 328,
+      "end": 353,
+      "frames": 25,
+      "rms_db": -14.98,
+      "peak_db": -3.69,
+      "onsets": 3,
+      "impact": "hit",
+      "event_frames": [
+        328,
+        341,
+        342
+      ]
+    },
+    {
+      "shot": 21,
+      "start": 353,
+      "end": 365,
+      "frames": 12,
+      "rms_db": -16.63,
+      "peak_db": -4.39,
+      "onsets": 2,
+      "impact": "hit",
+      "event_frames": [
+        353,
+        359
+      ]
+    },
+    {
+      "shot": 22,
+      "start": 365,
+      "end": 376,
+      "frames": 11,
+      "rms_db": -19.6,
+      "peak_db": -5.27,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        366
+      ]
+    },
+    {
+      "shot": 23,
+      "start": 376,
+      "end": 390,
+      "frames": 14,
+      "rms_db": -11.77,
+      "peak_db": -3.38,
+      "onsets": 2,
+      "impact": "hit",
+      "event_frames": [
+        378,
+        378
+      ]
+    },
+    {
+      "shot": 24,
+      "start": 390,
+      "end": 401,
+      "frames": 11,
+      "rms_db": -17.1,
+      "peak_db": -4.85,
+      "onsets": 3,
+      "impact": "hit",
+      "event_frames": [
+        390,
+        396,
+        399
+      ]
+    },
+    {
+      "shot": 25,
+      "start": 401,
+      "end": 413,
+      "frames": 12,
+      "rms_db": -15.87,
+      "peak_db": -4.51,
+      "onsets": 2,
+      "impact": "hit",
+      "event_frames": [
+        401,
+        407
+      ]
+    },
+    {
+      "shot": 26,
+      "start": 413,
+      "end": 424,
+      "frames": 11,
+      "rms_db": -14.21,
+      "peak_db": -3.54,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        413
+      ]
+    },
+    {
+      "shot": 27,
+      "start": 424,
+      "end": 430,
+      "frames": 6,
+      "rms_db": -11.96,
+      "peak_db": -3.64,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        424
+      ]
+    },
+    {
+      "shot": 28,
+      "start": 430,
+      "end": 435,
+      "frames": 5,
+      "rms_db": -13.84,
+      "peak_db": -3.72,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        430
+      ]
+    },
+    {
+      "shot": 29,
+      "start": 435,
+      "end": 440,
+      "frames": 5,
+      "rms_db": -12.74,
+      "peak_db": -3.74,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        435
+      ]
+    },
+    {
+      "shot": 30,
+      "start": 440,
+      "end": 445,
+      "frames": 5,
+      "rms_db": -14.0,
+      "peak_db": -4.0,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        440
+      ]
+    },
+    {
+      "shot": 31,
+      "start": 445,
+      "end": 451,
+      "frames": 6,
+      "rms_db": -11.03,
+      "peak_db": -3.63,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        446
+      ]
+    },
+    {
+      "shot": 32,
+      "start": 451,
+      "end": 456,
+      "frames": 5,
+      "rms_db": -12.45,
+      "peak_db": -3.6,
+      "onsets": 0,
+      "impact": "quiet",
+      "event_frames": []
+    },
+    {
+      "shot": 33,
+      "start": 456,
+      "end": 461,
+      "frames": 5,
+      "rms_db": -10.8,
+      "peak_db": -3.39,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        456
+      ]
+    },
+    {
+      "shot": 34,
+      "start": 461,
+      "end": 466,
+      "frames": 5,
+      "rms_db": -12.72,
+      "peak_db": -3.71,
+      "onsets": 1,
+      "impact": "hit",
+      "event_frames": [
+        462
+      ]
+    },
+    {
+      "shot": 35,
+      "start": 466,
+      "end": 477,
+      "frames": 11,
+      "rms_db": -10.46,
+      "peak_db": -3.33,
+      "onsets": 2,
+      "impact": "hit",
+      "event_frames": [
+        467,
+        472
+      ]
+    },
+    {
+      "shot": 36,
+      "start": 477,
+      "end": 576,
+      "frames": 99,
+      "rms_db": -16.66,
+      "peak_db": -3.07,
+      "onsets": 4,
+      "impact": "hit",
+      "event_frames": [
+        477,
+        478,
+        523,
+        526
+      ]
+    }
+  ],
+  "cut_accents": [
+    {
+      "shot": 1,
+      "frame": 0,
+      "valid": false,
+      "total_jump_db": null,
+      "band_jump_db": null,
+      "accent": false
+    },
+    {
+      "shot": 2,
+      "frame": 55,
+      "valid": true,
+      "total_jump_db": 15.06,
+      "band_jump_db": {
+        "low": 23.9,
+        "mid": 11.24,
+        "high": 22.3
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 3,
+      "frame": 80,
+      "valid": true,
+      "total_jump_db": 17.02,
+      "band_jump_db": {
+        "low": 21.43,
+        "mid": 14.12,
+        "high": 12.4
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 4,
+      "frame": 105,
+      "valid": true,
+      "total_jump_db": 13.11,
+      "band_jump_db": {
+        "low": 20.99,
+        "mid": 9.34,
+        "high": 1.51
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 5,
+      "frame": 130,
+      "valid": true,
+      "total_jump_db": 5.94,
+      "band_jump_db": {
+        "low": 10.04,
+        "mid": 2.83,
+        "high": -4.96
+      },
+      "accent": true,
+      "near_event": false
+    },
+    {
+      "shot": 6,
+      "frame": 155,
+      "valid": true,
+      "total_jump_db": 7.82,
+      "band_jump_db": {
+        "low": 10.01,
+        "mid": 6.28,
+        "high": 2.34
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 7,
+      "frame": 167,
+      "valid": true,
+      "total_jump_db": -1.46,
+      "band_jump_db": {
+        "low": 1.0,
+        "mid": -2.43,
+        "high": -2.45
+      },
+      "accent": false,
+      "near_event": false
+    },
+    {
+      "shot": 8,
+      "frame": 179,
+      "valid": true,
+      "total_jump_db": 14.71,
+      "band_jump_db": {
+        "low": 21.17,
+        "mid": 12.99,
+        "high": 6.18
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 9,
+      "frame": 191,
+      "valid": true,
+      "total_jump_db": 4.03,
+      "band_jump_db": {
+        "low": 2.37,
+        "mid": 5.25,
+        "high": 3.34
+      },
+      "accent": true,
+      "near_event": false
+    },
+    {
+      "shot": 10,
+      "frame": 204,
+      "valid": true,
+      "total_jump_db": 10.72,
+      "band_jump_db": {
+        "low": 17.24,
+        "mid": 7.72,
+        "high": 5.2
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 11,
+      "frame": 216,
+      "valid": true,
+      "total_jump_db": 5.38,
+      "band_jump_db": {
+        "low": 3.03,
+        "mid": 6.48,
+        "high": 5.92
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 12,
+      "frame": 229,
+      "valid": true,
+      "total_jump_db": 10.81,
+      "band_jump_db": {
+        "low": 20.61,
+        "mid": 6.38,
+        "high": -3.62
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 13,
+      "frame": 241,
+      "valid": true,
+      "total_jump_db": 2.21,
+      "band_jump_db": {
+        "low": 2.96,
+        "mid": 2.15,
+        "high": 4.18
+      },
+      "accent": false,
+      "near_event": false
+    },
+    {
+      "shot": 14,
+      "frame": 254,
+      "valid": true,
+      "total_jump_db": 7.15,
+      "band_jump_db": {
+        "low": 16.6,
+        "mid": 4.7,
+        "high": 6.02
+      },
+      "accent": true,
+      "near_event": false
+    },
+    {
+      "shot": 15,
+      "frame": 266,
+      "valid": true,
+      "total_jump_db": 3.67,
+      "band_jump_db": {
+        "low": 0.14,
+        "mid": 3.45,
+        "high": 7.08
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 16,
+      "frame": 279,
+      "valid": true,
+      "total_jump_db": 4.97,
+      "band_jump_db": {
+        "low": 8.95,
+        "mid": 3.13,
+        "high": -6.8
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 17,
+      "frame": 303,
+      "valid": true,
+      "total_jump_db": 10.56,
+      "band_jump_db": {
+        "low": 10.92,
+        "mid": 9.06,
+        "high": 22.59
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 18,
+      "frame": 316,
+      "valid": true,
+      "total_jump_db": 3.32,
+      "band_jump_db": {
+        "low": 3.23,
+        "mid": 3.44,
+        "high": -4.0
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 19,
+      "frame": 322,
+      "valid": true,
+      "total_jump_db": 8.22,
+      "band_jump_db": {
+        "low": 2.83,
+        "mid": 9.34,
+        "high": 1.29
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 20,
+      "frame": 328,
+      "valid": true,
+      "total_jump_db": 15.61,
+      "band_jump_db": {
+        "low": 15.8,
+        "mid": 14.86,
+        "high": 8.8
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 21,
+      "frame": 353,
+      "valid": true,
+      "total_jump_db": 4.36,
+      "band_jump_db": {
+        "low": 7.77,
+        "mid": 2.68,
+        "high": -4.15
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 22,
+      "frame": 365,
+      "valid": true,
+      "total_jump_db": 6.8,
+      "band_jump_db": {
+        "low": 9.1,
+        "mid": 4.79,
+        "high": 7.73
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 23,
+      "frame": 376,
+      "valid": true,
+      "total_jump_db": -0.33,
+      "band_jump_db": {
+        "low": -0.1,
+        "mid": -0.65,
+        "high": 2.26
+      },
+      "accent": false,
+      "near_event": false
+    },
+    {
+      "shot": 24,
+      "frame": 390,
+      "valid": true,
+      "total_jump_db": 3.54,
+      "band_jump_db": {
+        "low": 5.03,
+        "mid": 2.04,
+        "high": -5.55
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 25,
+      "frame": 401,
+      "valid": true,
+      "total_jump_db": 7.16,
+      "band_jump_db": {
+        "low": 7.55,
+        "mid": 6.02,
+        "high": 11.82
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 26,
+      "frame": 413,
+      "valid": true,
+      "total_jump_db": 6.96,
+      "band_jump_db": {
+        "low": 8.33,
+        "mid": 4.24,
+        "high": -0.58
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 27,
+      "frame": 424,
+      "valid": true,
+      "total_jump_db": 8.51,
+      "band_jump_db": {
+        "low": 10.67,
+        "mid": 4.55,
+        "high": 10.84
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 28,
+      "frame": 430,
+      "valid": true,
+      "total_jump_db": 1.57,
+      "band_jump_db": {
+        "low": 1.55,
+        "mid": 1.8,
+        "high": 1.21
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 29,
+      "frame": 435,
+      "valid": true,
+      "total_jump_db": 5.95,
+      "band_jump_db": {
+        "low": 6.96,
+        "mid": 3.71,
+        "high": 8.12
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 30,
+      "frame": 440,
+      "valid": true,
+      "total_jump_db": 2.6,
+      "band_jump_db": {
+        "low": 2.52,
+        "mid": 2.93,
+        "high": 10.21
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 31,
+      "frame": 445,
+      "valid": true,
+      "total_jump_db": 6.43,
+      "band_jump_db": {
+        "low": 6.73,
+        "mid": 4.18,
+        "high": 14.37
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 32,
+      "frame": 451,
+      "valid": true,
+      "total_jump_db": 2.14,
+      "band_jump_db": {
+        "low": 2.33,
+        "mid": 1.24,
+        "high": 1.12
+      },
+      "accent": false,
+      "near_event": false
+    },
+    {
+      "shot": 33,
+      "frame": 456,
+      "valid": true,
+      "total_jump_db": 7.17,
+      "band_jump_db": {
+        "low": 6.03,
+        "mid": 6.96,
+        "high": 10.6
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 34,
+      "frame": 461,
+      "valid": true,
+      "total_jump_db": 0.96,
+      "band_jump_db": {
+        "low": 0.63,
+        "mid": 2.34,
+        "high": 10.26
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 35,
+      "frame": 466,
+      "valid": true,
+      "total_jump_db": 5.27,
+      "band_jump_db": {
+        "low": 5.15,
+        "mid": 5.06,
+        "high": 13.09
+      },
+      "accent": true,
+      "near_event": true
+    },
+    {
+      "shot": 36,
+      "frame": 477,
+      "valid": true,
+      "total_jump_db": 7.87,
+      "band_jump_db": {
+        "low": 9.86,
+        "mid": 1.41,
+        "high": 10.62
+      },
+      "accent": true,
+      "near_event": true
+    }
+  ],
+  "title_window": {
+    "title_frame": 477,
+    "title_s": 19.875,
+    "frame_rms_db": {
+      "474": -10.38,
+      "475": -12.79,
+      "476": -17.56,
+      "477": -8.48,
+      "478": -5.88,
+      "479": -7.44,
+      "480": -7.51,
+      "481": -8.25,
+      "482": -8.75,
+      "483": -10.34
+    },
+    "bass_return_check_s": 21.2,
+    "bass_return_frame_rms_db": {
+      "504": -17.64,
+      "505": -17.98,
+      "506": -18.62,
+      "507": -20.79,
+      "508": -20.84,
+      "509": -21.98,
+      "510": -22.98,
+      "511": -22.0,
+      "512": -24.23,
+      "513": -24.69,
+      "514": -24.57
+    }
+  },
+  "design": [
+    {
+      "t": 0.25,
+      "frame": 6,
+      "shot": 1,
+      "instrument": "guqin",
+      "detail": "D2 采样上移2半音到E2；bell bus；1s tail（代码 tail=1.0）",
+      "source": "score_v11.py K27",
+      "end": 1.25,
+      "end_frame": 30,
+      "level_db": -25.0,
+      "semitones": 2.0
+    },
+    {
+      "t": 0.3,
+      "frame": 7,
+      "shot": 1,
+      "instrument": "qingyi voice",
+      "detail": "qya3 source 0.22s; 1.95s phrase; Bb pentatonic down -1.14 to A-gong",
+      "source": "score_v11.py K27",
+      "end": 2.25,
+      "end_frame": 54,
+      "level_db": -21.0,
+      "pan": -0.1,
+      "semitones": -1.14
+    },
+    {
+      "t": 1.5,
+      "frame": 36,
+      "shot": 1,
+      "instrument": "drone E1",
+      "detail": "sine 41.20Hz + -20dB octave；env -64@1.5→-41@2.4→-31@6.6→-22@13.2",
+      "source": "score_v11.py K27",
+      "end": 11.625,
+      "end_frame": 279
+    },
+    {
+      "t": 2.2883,
+      "frame": 55,
+      "shot": 2,
+      "instrument": "luogu intro pulse",
+      "detail": "luogu1 0.40–3.46s，speed 0.9871; ghost eighths growing into groove",
+      "source": "score_v11.py K27",
+      "end": 5.3883,
+      "end_frame": 129
+    },
+    {
+      "t": 2.3083,
+      "frame": 55,
+      "shot": 2,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -17.0,
+      "semitones": 3.73,
+      "beat": 4.0
+    },
+    {
+      "t": 2.3117,
+      "frame": 55,
+      "shot": 2,
+      "instrument": "bell",
+      "detail": "bell3 C5参考移调，目标F#5",
+      "source": "score_v11.py K27",
+      "end": 3.2617,
+      "end_frame": 78,
+      "level_db": -19.0,
+      "pan": 0.15,
+      "semitones": 6.0
+    },
+    {
+      "t": 3.3417,
+      "frame": 80,
+      "shot": 3,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -16.0,
+      "semitones": 3.73,
+      "beat": 6.0
+    },
+    {
+      "t": 3.3533,
+      "frame": 80,
+      "shot": 3,
+      "instrument": "bell",
+      "detail": "bell3 C5参考移调，目标B4",
+      "source": "score_v11.py K27",
+      "end": 4.3033,
+      "end_frame": 103,
+      "level_db": -16.0,
+      "pan": -0.15,
+      "semitones": -1.0
+    },
+    {
+      "t": 4.375,
+      "frame": 105,
+      "shot": 4,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -15.0,
+      "semitones": 3.73,
+      "beat": 8.0
+    },
+    {
+      "t": 4.395,
+      "frame": 105,
+      "shot": 4,
+      "instrument": "bell",
+      "detail": "bell3 C5参考移调，目标G#4",
+      "source": "score_v11.py K27",
+      "end": 6.195,
+      "end_frame": 149,
+      "level_db": -16.0,
+      "pan": 0.1,
+      "semitones": -4.0
+    },
+    {
+      "t": 4.4,
+      "frame": 106,
+      "shot": 4,
+      "instrument": "sheng bed",
+      "detail": "looped chord +1 semitone，hp170，brightness 8→18s；env -60@4.4→-32@5.4→-21@9.5→-13@12.9→-17@13.6→-15@15.7→-12@19.2→stop",
+      "source": "score_v11.py K27",
+      "end": 19.875,
+      "end_frame": 477
+    },
+    {
+      "t": 4.6132,
+      "frame": 111,
+      "shot": 4,
+      "instrument": "luogu percussion bed",
+      "detail": "source luogu1 7.30–18.37s，speed 0.9940; env 5.05/-60→5.4/-8→9.5/-5→15.75/-3→17.68/-90",
+      "source": "score_v11.py K27",
+      "end": 15.75,
+      "end_frame": 378
+    },
+    {
+      "t": 5.4083,
+      "frame": 130,
+      "shot": 5,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -11.0,
+      "semitones": 3.73,
+      "beat": 10.0
+    },
+    {
+      "t": 5.4083,
+      "frame": 130,
+      "shot": 5,
+      "instrument": "drone eighth pulse",
+      "detail": "cosine swell on every eighth from beat10；2s ramp；6dB depth",
+      "source": "score_v11.py K27",
+      "end": 19.875,
+      "end_frame": 477,
+      "beat": 10.0
+    },
+    {
+      "t": 6.2645,
+      "frame": 150,
+      "shot": 5,
+      "instrument": "jinghu",
+      "detail": "jinghu1 source 2.90s; hp400/lp6500; 30ms fade-in",
+      "source": "score_v11.py K27",
+      "end": 9.4145,
+      "end_frame": 226,
+      "level_db": -20.0,
+      "pan": -0.12,
+      "semitones": 0.8
+    },
+    {
+      "t": 6.4417,
+      "frame": 155,
+      "shot": 6,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -13.0,
+      "semitones": 3.73,
+      "beat": 12.0
+    },
+    {
+      "t": 7.475,
+      "frame": 179,
+      "shot": 8,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -9.0,
+      "semitones": 3.73,
+      "beat": 14.0
+    },
+    {
+      "t": 8.5083,
+      "frame": 204,
+      "shot": 10,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -12.0,
+      "semitones": 3.73,
+      "beat": 16.0
+    },
+    {
+      "t": 9.5417,
+      "frame": 229,
+      "shot": 12,
+      "instrument": "tanggu deep",
+      "detail": "large stroke down 8.2 semitones，low-pass 120Hz，0.7s",
+      "source": "score_v11.py K27",
+      "level_db": -14.0,
+      "semitones": -8.2,
+      "beat": 18.0
+    },
+    {
+      "t": 9.5417,
+      "frame": 229,
+      "shot": 12,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -10.0,
+      "semitones": 3.73,
+      "beat": 18.0
+    },
+    {
+      "t": 9.5417,
+      "frame": 229,
+      "shot": 12,
+      "instrument": "qingyi voice",
+      "detail": "qya3 source 5.60s; 2.16s phrase; Bb pentatonic down -1.14 to A-gong",
+      "source": "score_v11.py K27",
+      "end": 11.7,
+      "end_frame": 281,
+      "level_db": -14.0,
+      "pan": 0.15,
+      "semitones": -1.14
+    },
+    {
+      "t": 9.5417,
+      "frame": 229,
+      "shot": 12,
+      "instrument": "pipa bed",
+      "detail": "pipa1 6–12s；hp150，EQ2500/-3/Q1；env -60@9.4→-16@9.9→-16@11.3→-60@11.75",
+      "source": "score_v11.py K27",
+      "end": 15.5417,
+      "end_frame": 373
+    },
+    {
+      "t": 10.575,
+      "frame": 254,
+      "shot": 14,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -14.0,
+      "semitones": 3.73,
+      "beat": 20.0
+    },
+    {
+      "t": 10.575,
+      "frame": 254,
+      "shot": 14,
+      "instrument": "seq ringing gong2",
+      "detail": "kit gongr, length 1.6s",
+      "source": "score_v11.py K27",
+      "end": 12.175,
+      "end_frame": 292,
+      "level_db": -7.0,
+      "pan": 0.0,
+      "semitones": -0.76,
+      "beat": 20.0
+    },
+    {
+      "t": 11.0917,
+      "frame": 266,
+      "shot": 15,
+      "instrument": "seq sixteenth tap",
+      "detail": "kit s16, length 0.125s",
+      "source": "score_v11.py K27",
+      "end": 11.2167,
+      "end_frame": 269,
+      "level_db": -9.0,
+      "pan": 0.1,
+      "semitones": -1.0,
+      "beat": 21.0
+    },
+    {
+      "t": 11.6083,
+      "frame": 279,
+      "shot": 16,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -10.0,
+      "semitones": 3.73,
+      "beat": 22.0
+    },
+    {
+      "t": 11.625,
+      "frame": 279,
+      "shot": 16,
+      "instrument": "drone pitch step",
+      "detail": "30ms continuous-phase glide；+5=A1, +7=B1",
+      "source": "score_v11.py K27",
+      "end": 11.655,
+      "end_frame": 280,
+      "semitones": 5.0
+    },
+    {
+      "t": 11.625,
+      "frame": 279,
+      "shot": 16,
+      "instrument": "drone A1/B1",
+      "detail": "E1→A1 at 11.625s, A1→B1 at 15.75s；-12dB by 19.8s then title stop",
+      "source": "score_v11.py K27",
+      "end": 19.875,
+      "end_frame": 477
+    },
+    {
+      "t": 12.125,
+      "frame": 291,
+      "shot": 16,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -15.0,
+      "semitones": 3.73,
+      "beat": 23.0
+    },
+    {
+      "t": 12.6417,
+      "frame": 303,
+      "shot": 17,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -13.0,
+      "semitones": 3.73,
+      "beat": 24.0
+    },
+    {
+      "t": 13.1583,
+      "frame": 316,
+      "shot": 18,
+      "instrument": "seq small tanggu strong",
+      "detail": "kit xds, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 13.4083,
+      "end_frame": 322,
+      "level_db": -14.0,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 25.0
+    },
+    {
+      "t": 13.4167,
+      "frame": 322,
+      "shot": 19,
+      "instrument": "seq small tanggu weak",
+      "detail": "kit xdw, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 13.6667,
+      "end_frame": 328,
+      "level_db": -13.5,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 25.5
+    },
+    {
+      "t": 13.675,
+      "frame": 328,
+      "shot": 20,
+      "instrument": "tanggu deep",
+      "detail": "large stroke down 8.2 semitones，low-pass 120Hz，0.7s",
+      "source": "score_v11.py K27",
+      "level_db": -13.0,
+      "semitones": -8.2,
+      "beat": 26.0
+    },
+    {
+      "t": 13.675,
+      "frame": 328,
+      "shot": 20,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -9.0,
+      "semitones": 3.73,
+      "beat": 26.0
+    },
+    {
+      "t": 13.675,
+      "frame": 328,
+      "shot": 20,
+      "instrument": "seq small tanggu strong",
+      "detail": "kit xds, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 13.925,
+      "end_frame": 334,
+      "level_db": -17.0,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 26.0
+    },
+    {
+      "t": 13.675,
+      "frame": 328,
+      "shot": 20,
+      "instrument": "qingyi voice",
+      "detail": "qya3 source 21.75s; 1.78s phrase; Bb pentatonic down -1.14 to A-gong",
+      "source": "score_v11.py K27",
+      "end": 15.455,
+      "end_frame": 371,
+      "level_db": -14.5,
+      "pan": -0.1,
+      "semitones": -1.14
+    },
+    {
+      "t": 13.9333,
+      "frame": 334,
+      "shot": 20,
+      "instrument": "seq small tanggu weak",
+      "detail": "kit xdw, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 14.1833,
+      "end_frame": 340,
+      "level_db": -16.57,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 26.5
+    },
+    {
+      "t": 14.1917,
+      "frame": 341,
+      "shot": 20,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -13.0,
+      "semitones": 3.73,
+      "beat": 27.0
+    },
+    {
+      "t": 14.1917,
+      "frame": 341,
+      "shot": 20,
+      "instrument": "seq small tanggu strong",
+      "detail": "kit xds, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 14.4417,
+      "end_frame": 347,
+      "level_db": -16.14,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 27.0
+    },
+    {
+      "t": 14.45,
+      "frame": 347,
+      "shot": 20,
+      "instrument": "seq small tanggu weak",
+      "detail": "kit xdw, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 14.7,
+      "end_frame": 353,
+      "level_db": -15.71,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 27.5
+    },
+    {
+      "t": 14.7083,
+      "frame": 353,
+      "shot": 21,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -12.0,
+      "semitones": 3.73,
+      "beat": 28.0
+    },
+    {
+      "t": 14.7083,
+      "frame": 353,
+      "shot": 21,
+      "instrument": "seq small tanggu strong",
+      "detail": "kit xds, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 14.9583,
+      "end_frame": 359,
+      "level_db": -15.29,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 28.0
+    },
+    {
+      "t": 14.9667,
+      "frame": 359,
+      "shot": 21,
+      "instrument": "seq small tanggu weak",
+      "detail": "kit xdw, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 15.2167,
+      "end_frame": 365,
+      "level_db": -14.86,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 28.5
+    },
+    {
+      "t": 15.225,
+      "frame": 365,
+      "shot": 22,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -12.0,
+      "semitones": 3.73,
+      "beat": 29.0
+    },
+    {
+      "t": 15.225,
+      "frame": 365,
+      "shot": 22,
+      "instrument": "seq small tanggu strong",
+      "detail": "kit xds, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 15.475,
+      "end_frame": 371,
+      "level_db": -14.43,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 29.0
+    },
+    {
+      "t": 15.42,
+      "frame": 370,
+      "shot": 22,
+      "instrument": "breath duck",
+      "detail": "all buses except voice duck to -20dB，restore at 15.75",
+      "source": "score_v11.py K27",
+      "end": 15.75,
+      "end_frame": 378
+    },
+    {
+      "t": 15.75,
+      "frame": 378,
+      "shot": 23,
+      "instrument": "tanggu deep",
+      "detail": "large stroke down 8.2 semitones，low-pass 120Hz，0.7s",
+      "source": "score_v11.py K27",
+      "level_db": -8.0,
+      "semitones": -8.2,
+      "beat": 30.0
+    },
+    {
+      "t": 15.75,
+      "frame": 378,
+      "shot": 23,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -5.5,
+      "semitones": 3.73,
+      "beat": 30.0
+    },
+    {
+      "t": 15.75,
+      "frame": 378,
+      "shot": 23,
+      "instrument": "drone pitch step",
+      "detail": "30ms continuous-phase glide；+5=A1, +7=B1",
+      "source": "score_v11.py K27",
+      "end": 15.78,
+      "end_frame": 379,
+      "semitones": 7.0
+    },
+    {
+      "t": 15.75,
+      "frame": 378,
+      "shot": 23,
+      "instrument": "seq gong+cymbal+drum",
+      "detail": "kit cangm, length 0.5s",
+      "source": "score_v11.py K27",
+      "end": 16.25,
+      "end_frame": 390,
+      "level_db": -7.0,
+      "pan": 0.0,
+      "beat": 30.0
+    },
+    {
+      "t": 15.75,
+      "frame": 378,
+      "shot": 23,
+      "instrument": "luogu percussion bed",
+      "detail": "source luogu1 18.37–20.42s，speed 1.0603; env 5.05/-60→5.4/-8→9.5/-5→15.75/-3→17.68/-90",
+      "source": "score_v11.py K27",
+      "end": 17.6833,
+      "end_frame": 424
+    },
+    {
+      "t": 15.95,
+      "frame": 383,
+      "shot": 23,
+      "instrument": "carve 680Hz",
+      "detail": "-4dB Q1.1 on seq/perc/sheng/drum",
+      "source": "score_v11.py K27",
+      "end": 19.875,
+      "end_frame": 477
+    },
+    {
+      "t": 15.9917,
+      "frame": 384,
+      "shot": 23,
+      "instrument": "seq small tanggu weak",
+      "detail": "kit xdw, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 16.2417,
+      "end_frame": 390,
+      "level_db": -12.75,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 30.5
+    },
+    {
+      "t": 15.9917,
+      "frame": 384,
+      "shot": 23,
+      "instrument": "qingyi voice",
+      "detail": "qya3 source 24.26s; 4.33s phrase; Bb pentatonic down -1.14 to A-gong",
+      "source": "score_v11.py K27",
+      "end": 20.325,
+      "end_frame": 488,
+      "level_db": -17.0,
+      "pan": 0.1,
+      "semitones": -1.14
+    },
+    {
+      "t": 16.2333,
+      "frame": 390,
+      "shot": 24,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -12.0,
+      "semitones": 3.73,
+      "beat": 31.0
+    },
+    {
+      "t": 16.475,
+      "frame": 395,
+      "shot": 24,
+      "instrument": "seq small tanggu weak",
+      "detail": "kit xdw, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 16.725,
+      "end_frame": 401,
+      "level_db": -12.25,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 31.5
+    },
+    {
+      "t": 16.7167,
+      "frame": 401,
+      "shot": 25,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -11.0,
+      "semitones": 3.73,
+      "beat": 32.0
+    },
+    {
+      "t": 16.9583,
+      "frame": 407,
+      "shot": 25,
+      "instrument": "seq small tanggu weak",
+      "detail": "kit xdw, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 17.2083,
+      "end_frame": 413,
+      "level_db": -11.75,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 32.5
+    },
+    {
+      "t": 17.2,
+      "frame": 413,
+      "shot": 26,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -10.0,
+      "semitones": 3.73,
+      "beat": 33.0
+    },
+    {
+      "t": 17.2,
+      "frame": 413,
+      "shot": 26,
+      "instrument": "seq gong+cymbal+drum",
+      "detail": "kit cangm, length 0.5s",
+      "source": "score_v11.py K27",
+      "end": 17.7,
+      "end_frame": 425,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "beat": 33.0
+    },
+    {
+      "t": 17.4417,
+      "frame": 419,
+      "shot": 26,
+      "instrument": "seq small tanggu weak",
+      "detail": "kit xdw, length 0.25s",
+      "source": "score_v11.py K27",
+      "end": 17.6917,
+      "end_frame": 425,
+      "level_db": -11.25,
+      "pan": 0.12,
+      "semitones": -1.0,
+      "beat": 33.5
+    },
+    {
+      "t": 17.6833,
+      "frame": 424,
+      "shot": 27,
+      "instrument": "tanggu deep",
+      "detail": "large stroke down 8.2 semitones，low-pass 120Hz，0.7s",
+      "source": "score_v11.py K27",
+      "level_db": -11.0,
+      "semitones": -8.2,
+      "beat": 34.0
+    },
+    {
+      "t": 17.6833,
+      "frame": 424,
+      "shot": 27,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -11.0,
+      "semitones": 3.73,
+      "beat": 34.0
+    },
+    {
+      "t": 17.6833,
+      "frame": 424,
+      "shot": 27,
+      "instrument": "seq gong+cymbal+drum",
+      "detail": "kit cangm, length 0.5s",
+      "source": "score_v11.py K27",
+      "end": 18.1833,
+      "end_frame": 436,
+      "level_db": -9.5,
+      "pan": 0.0,
+      "beat": 34.0
+    },
+    {
+      "t": 17.9025,
+      "frame": 430,
+      "shot": 28,
+      "instrument": "tanggu short",
+      "detail": "0.26s short stroke; humanized ±0.2 semitone and ±0.6dB",
+      "source": "score_v11.py K27",
+      "level_db": -13.0,
+      "semitones": 3.73,
+      "beat": 34.5
+    },
+    {
+      "t": 17.9025,
+      "frame": 430,
+      "shot": 28,
+      "instrument": "seq small gong",
+      "detail": "kit tai0, length 0.2s",
+      "source": "score_v11.py K27",
+      "end": 18.1025,
+      "end_frame": 434,
+      "level_db": -14.0,
+      "pan": -0.2,
+      "semitones": 0.0,
+      "beat": 34.5
+    },
+    {
+      "t": 18.1217,
+      "frame": 435,
+      "shot": 29,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -10.2,
+      "semitones": 3.73,
+      "beat": 35.0
+    },
+    {
+      "t": 18.1217,
+      "frame": 435,
+      "shot": 29,
+      "instrument": "seq gong+cymbal+drum",
+      "detail": "kit cangm, length 0.5s",
+      "source": "score_v11.py K27",
+      "end": 18.6217,
+      "end_frame": 447,
+      "level_db": -8.8,
+      "pan": 0.0,
+      "beat": 35.0
+    },
+    {
+      "t": 18.3408,
+      "frame": 440,
+      "shot": 30,
+      "instrument": "tanggu short",
+      "detail": "0.26s short stroke; humanized ±0.2 semitone and ±0.6dB",
+      "source": "score_v11.py K27",
+      "level_db": -12.0,
+      "semitones": 3.73,
+      "beat": 35.5
+    },
+    {
+      "t": 18.3408,
+      "frame": 440,
+      "shot": 30,
+      "instrument": "seq small gong",
+      "detail": "kit tai0, length 0.2s",
+      "source": "score_v11.py K27",
+      "end": 18.5408,
+      "end_frame": 445,
+      "level_db": -13.0,
+      "pan": 0.2,
+      "semitones": 0.0,
+      "beat": 35.5
+    },
+    {
+      "t": 18.56,
+      "frame": 445,
+      "shot": 31,
+      "instrument": "tanggu deep",
+      "detail": "large stroke down 8.2 semitones，low-pass 120Hz，0.7s",
+      "source": "score_v11.py K27",
+      "level_db": -11.0,
+      "semitones": -8.2,
+      "beat": 36.0
+    },
+    {
+      "t": 18.56,
+      "frame": 445,
+      "shot": 31,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -9.5,
+      "semitones": 3.73,
+      "beat": 36.0
+    },
+    {
+      "t": 18.56,
+      "frame": 445,
+      "shot": 31,
+      "instrument": "seq gong+cymbal+drum",
+      "detail": "kit cangm, length 0.5s",
+      "source": "score_v11.py K27",
+      "end": 19.06,
+      "end_frame": 457,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "beat": 36.0
+    },
+    {
+      "t": 18.7792,
+      "frame": 451,
+      "shot": 32,
+      "instrument": "tanggu short",
+      "detail": "0.26s short stroke; humanized ±0.2 semitone and ±0.6dB",
+      "source": "score_v11.py K27",
+      "level_db": -11.0,
+      "semitones": 3.73,
+      "beat": 36.5
+    },
+    {
+      "t": 18.7792,
+      "frame": 451,
+      "shot": 32,
+      "instrument": "seq small gong",
+      "detail": "kit tai0, length 0.2s",
+      "source": "score_v11.py K27",
+      "end": 18.9792,
+      "end_frame": 455,
+      "level_db": -12.0,
+      "pan": -0.2,
+      "semitones": 0.0,
+      "beat": 36.5
+    },
+    {
+      "t": 18.9983,
+      "frame": 456,
+      "shot": 33,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -8.7,
+      "semitones": 3.73,
+      "beat": 37.0
+    },
+    {
+      "t": 18.9983,
+      "frame": 456,
+      "shot": 33,
+      "instrument": "seq gong+cymbal+drum",
+      "detail": "kit cangm, length 0.5s",
+      "source": "score_v11.py K27",
+      "end": 19.4983,
+      "end_frame": 468,
+      "level_db": -7.2,
+      "pan": 0.0,
+      "beat": 37.0
+    },
+    {
+      "t": 19.055,
+      "frame": 457,
+      "shot": 33,
+      "instrument": "luogu lead roll",
+      "detail": "last 0.4s of clapper-drum roll into gong; env -60@19.3→-12@19.45→-5@19.87",
+      "source": "score_v11.py K27",
+      "end": 19.875,
+      "end_frame": 477
+    },
+    {
+      "t": 19.2175,
+      "frame": 461,
+      "shot": 34,
+      "instrument": "tanggu short",
+      "detail": "0.26s short stroke; humanized ±0.2 semitone and ±0.6dB",
+      "source": "score_v11.py K27",
+      "level_db": -10.0,
+      "semitones": 3.73,
+      "beat": 37.5
+    },
+    {
+      "t": 19.2175,
+      "frame": 461,
+      "shot": 34,
+      "instrument": "seq small gong",
+      "detail": "kit tai0, length 0.2s",
+      "source": "score_v11.py K27",
+      "end": 19.4175,
+      "end_frame": 466,
+      "level_db": -11.0,
+      "pan": 0.2,
+      "semitones": 0.0,
+      "beat": 37.5
+    },
+    {
+      "t": 19.4367,
+      "frame": 466,
+      "shot": 35,
+      "instrument": "tanggu deep",
+      "detail": "large stroke down 8.2 semitones，low-pass 120Hz，0.7s",
+      "source": "score_v11.py K27",
+      "level_db": -11.0,
+      "semitones": -8.2,
+      "beat": 38.0
+    },
+    {
+      "t": 19.4367,
+      "frame": 466,
+      "shot": 35,
+      "instrument": "tanggu large",
+      "detail": "drums.wav 27.862s 上移3.73半音；~1.8s sample，0.3s tail",
+      "source": "score_v11.py K27",
+      "level_db": -8.0,
+      "semitones": 3.73,
+      "beat": 38.0
+    },
+    {
+      "t": 19.4367,
+      "frame": 466,
+      "shot": 35,
+      "instrument": "seq gong+cymbal+drum",
+      "detail": "kit cangm, length 0.5s",
+      "source": "score_v11.py K27",
+      "end": 19.9367,
+      "end_frame": 478,
+      "level_db": -6.5,
+      "pan": 0.0,
+      "beat": 38.0
+    },
+    {
+      "t": 19.6558,
+      "frame": 472,
+      "shot": 35,
+      "instrument": "tanggu short",
+      "detail": "0.26s short stroke; humanized ±0.2 semitone and ±0.6dB",
+      "source": "score_v11.py K27",
+      "level_db": -8.0,
+      "semitones": 3.73,
+      "beat": 38.5
+    },
+    {
+      "t": 19.6558,
+      "frame": 472,
+      "shot": 35,
+      "instrument": "seq small gong",
+      "detail": "kit tai0, length 0.2s",
+      "source": "score_v11.py K27",
+      "end": 19.8558,
+      "end_frame": 477,
+      "level_db": -10.0,
+      "pan": -0.2,
+      "semitones": 0.0,
+      "beat": 38.5
+    },
+    {
+      "t": 19.875,
+      "frame": 477,
+      "shot": 36,
+      "instrument": "title hit tanggu deep",
+      "detail": "same deep tanggu source，left to ring",
+      "source": "score_v11.py K27",
+      "level_db": 0.0,
+      "semitones": -8.2
+    },
+    {
+      "t": 19.875,
+      "frame": 477,
+      "shot": 36,
+      "instrument": "title hit tanggu large",
+      "detail": "same large tanggu source",
+      "source": "score_v11.py K27",
+      "level_db": -9.0,
+      "semitones": 3.73
+    },
+    {
+      "t": 19.875,
+      "frame": 477,
+      "shot": 36,
+      "instrument": "title stop",
+      "detail": "smooth-gain 24ms fade on all pre-title buses and room; hit bus added after stop",
+      "source": "score_v11.py K27",
+      "end": 19.899,
+      "end_frame": 478
+    },
+    {
+      "t": 19.875,
+      "frame": 477,
+      "shot": 36,
+      "instrument": "title hit gong",
+      "detail": "natural luogu1 28.50s，2.3s，EQ240/-5/Q0.8，dark room",
+      "source": "score_v11.py K27",
+      "end": 22.175,
+      "end_frame": 532,
+      "level_db": -4.0
+    },
+    {
+      "t": 19.875,
+      "frame": 477,
+      "shot": 36,
+      "instrument": "title hit guqin E2",
+      "detail": "low qin return inside the title hit; nominal 4.8s sample, final mix fades last 0.25s; no separate after/drop in K27",
+      "source": "score_v11.py K27",
+      "end": 24.0,
+      "end_frame": 576,
+      "level_db": -15.0,
+      "semitones": 2.0
+    }
+  ]
+}
