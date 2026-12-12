@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>China · Muse 全流程复刻版（36 镜 / 24 秒）</title>
+<meta name="description" content="基于 zahT3/china 复刻：全程 Muse Image 36 底图 + Muse Video 22 镜 + 自研物理建模国乐与拟音配乐。">
+<style>
+  :root {
+    --bg: #08090c;
+    --panel: #111319;
+    --panel-2: #171a22;
+    --border: rgba(235, 224, 206, 0.12);
+    --border-hi: rgba(208, 173, 114, 0.45);
+    --text: #f2ece2;
+    --muted: #a69f93;
+    --gold: #d0ad72;
+    --gold-dim: rgba(208, 173, 114, 0.14);
+    --serif: "Times New Roman", "Songti SC", "Noto Serif SC", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: radial-gradient(1200px 640px at 50% -10%, rgba(208, 173, 114, 0.08), transparent 65%), var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--gold); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+  header {
+    padding: 36px 0 22px;
+    display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand h1 {
+    font-family: var(--serif);
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: var(--text);
+  }
+  .brand h1 span { color: var(--gold); font-size: 0.56em; font-family: var(--sans); font-weight: 400; letter-spacing: 0.1em; margin-left: 10px; vertical-align: middle; }
+  .brand p { color: var(--muted); font-size: 14px; margin-top: 6px; }
+  .nav-links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 8px 15px; border-radius: 999px; font-size: 13px;
+    border: 1px solid var(--border); background: var(--panel); color: var(--text);
+    cursor: pointer; transition: all .18s ease;
+  }
+  .btn:hover { border-color: var(--border-hi); background: var(--panel-2); text-decoration: none; }
+  .btn-gold { background: var(--gold-dim); border-color: var(--border-hi); color: #f6dfba; }
+  .btn-gold:hover { background: rgba(208, 173, 114, 0.24); }
+
+  /* Player Stage */
+  .stage { padding: 26px 0 18px; }
+  .toolbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    margin-bottom: 14px;
+  }
+  .tabs { display: inline-flex; background: var(--panel); border: 1px solid var(--border); border-radius: 999px; padding: 4px; gap: 4px; }
+  .tab {
+    border: none; background: transparent; color: var(--muted); padding: 7px 16px;
+    border-radius: 999px; font-size: 13px; cursor: pointer; transition: all .18s ease; font-family: var(--sans);
+  }
+  .tab.active { background: var(--gold); color: #12100c; font-weight: 600; }
+  .tab:not(.active):hover { color: var(--text); }
+  .live-badge {
+    display: inline-flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted);
+    background: var(--panel); border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .live-badge strong { color: var(--gold); font-weight: 600; }
+  .live-badge .sub { color: var(--text); font-family: var(--serif); font-style: italic; }
+
+  .video-shell {
+    position: relative; width: 100%; aspect-ratio: 16 / 9;
+    background: #000; border-radius: 14px; overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65);
+  }
+  .video-shell video { width: 100%; height: 100%; display: block; object-fit: contain; background: #000; }
+
+  /* Arc line & 36-shot timeline */
+  .timeline-box {
+    margin-top: 14px; background: var(--panel); border: 1px solid var(--border);
+    border-radius: 12px; padding: 14px 16px;
+  }
+  .timeline-head {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
+    font-size: 12px; color: var(--muted); margin-bottom: 10px;
+  }
+  .shot-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(106px, 1fr)); gap: 6px;
+  }
+  .shot-pill {
+    display: flex; align-items: center; justify-content: space-between; gap: 4px;
+    padding: 5px 8px; border-radius: 7px; font-size: 11.5px;
+    background: rgba(255,255,255,0.025); border: 1px solid rgba(255,255,255,0.06);
+    color: var(--muted); cursor: pointer; transition: all .14s ease; text-align: left;
+    font-family: var(--sans);
+  }
+  .shot-pill:hover { border-color: var(--border-hi); color: var(--text); background: rgba(208,173,114,0.08); }
+  .shot-pill.active {
+    background: var(--gold-dim); border-color: var(--gold); color: #fff4df;
+    box-shadow: 0 0 0 1px rgba(208,173,114,0.28) inset;
+  }
+  .shot-pill .num { color: var(--gold); font-variant-numeric: tabular-nums; font-size: 10.5px; opacity: 0.9; }
+  .shot-pill .kind { font-size: 9.5px; padding: 1px 4px; border-radius: 4px; background: rgba(255,255,255,0.06); }
+  .shot-pill.vid .kind { color: #d0ad72; background: rgba(208,173,114,0.14); }
+
+  /* Stats */
+  .stats {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px;
+    margin: 24px 0;
+  }
+  .stat {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px;
+  }
+  .stat .k { font-size: 12px; color: var(--muted); }
+  .stat .v { font-size: 22px; font-weight: 600; color: var(--text); margin: 4px 0 2px; font-family: var(--serif); }
+  .stat .d { font-size: 12px; color: var(--muted); }
+
+  /* Sections */
+  section { margin: 36px 0; }
+  h2 {
+    font-family: var(--serif); font-size: 22px; font-weight: 500; letter-spacing: 0.03em;
+    margin-bottom: 14px; display: flex; align-items: center; gap: 10px;
+  }
+  h2::before { content: ""; width: 3px; height: 18px; background: var(--gold); border-radius: 2px; }
+
+  .dl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .dl-card {
+    display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px;
+    transition: border-color .18s ease, transform .18s ease;
+  }
+  .dl-card:hover { border-color: var(--border-hi); transform: translateY(-2px); text-decoration: none; }
+  .dl-card h3 { font-size: 14.5px; color: var(--text); font-weight: 600; }
+  .dl-card p { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  .dl-meta { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--gold); margin-top: 6px; }
+
+  .figure {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+    margin-bottom: 16px;
+  }
+  .figure img { width: 100%; display: block; cursor: zoom-in; }
+  .figure figcaption { padding: 10px 14px; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+
+  details.gallery {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+  }
+  details.gallery summary { cursor: pointer; font-size: 14px; color: var(--gold); font-weight: 500; }
+  details.gallery .inner { margin-top: 14px; display: grid; gap: 14px; }
+
+  .doc-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .doc-item {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+    font-size: 13px; color: var(--text); display: block;
+  }
+  .doc-item span { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .doc-item:hover { border-color: var(--border-hi); text-decoration: none; }
+
+  footer {
+    margin: 48px 0 36px; padding-top: 22px; border-top: 1px solid var(--border);
+    font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+  }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.92); z-index: 999;
+    display: none; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 96vw; max-height: 94vh; border-radius: 8px; box-shadow: 0 20px 60px #000; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <h1>China <span>MUSE FULL-PIPELINE REMAKE</span></h1>
+      <p>基于 <a href="https://github.com/zahT3/china" target="_blank" rel="noopener">zahT3/china</a> 复刻 · 全程 Muse Image（36 镜）+ Muse Video（22 镜）+ 自研物理建模国乐配乐</p>
+    </div>
+    <div class="nav-links">
+      <a class="btn btn-gold" href="https://github.com/himing234-collab/china-muse-/releases/tag/v1.0.0" target="_blank" rel="noopener">下载 1080p 母带 / 资产包</a>
+      <a class="btn" href="https://github.com/himing234-collab/china-muse-" target="_blank" rel="noopener">GitHub 仓库</a>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="toolbar">
+      <div class="tabs" role="tablist" aria-label="音轨版本切换">
+        <button class="tab active" id="tab-muse" data-src="media/china-muse-preview.mp4" data-label="自研物理建模国乐 + 拟音（-14.6 LUFS）">自研国乐配乐版（主版）</button>
+        <button class="tab" id="tab-orig" data-src="media/china-orig-preview.mp4" data-label="原片 V9.14 音轨对照（CC BY-NC 4.0）">原片音轨对照版（A/B 盲听）</button>
+      </div>
+      <div class="live-badge" id="live-status">
+        <span>镜 <strong id="cur-shot">01</strong>/36</span>
+        <span id="cur-name">长城满月</span>
+        <span class="sub" id="cur-title"></span>
+        <span id="cur-time">00.00s / 24.00s</span>
+      </div>
+    </div>
+
+    <div class="video-shell">
+      <video id="player" controls playsinline preload="metadata" poster="images/poster.jpg">
+        <source src="media/china-muse-preview.mp4" type="video/mp4">
+        您的浏览器暂不支持 HTML5 视频播放，请直接前往 Releases 下载 MP4。
+      </video>
+    </div>
+
+    <div class="timeline-box">
+      <div class="timeline-head">
+        <span>36 镜时间轴（点击任意镜号直跳 · 切换顶部按钮可保留当前秒数无缝 A/B 试听）</span>
+        <span id="track-note">当前音轨：自研物理建模国乐 + 拟音（-14.6 LUFS）</span>
+      </div>
+      <div class="shot-grid" id="shot-grid"></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="k">视觉全链路</div>
+        <div class="v">36 底图 · 22 视频</div>
+        <div class="d">统一锁定 50.5% 共享弧线，14 镜静帧缓推</div>
+      </div>
+      <div class="stat">
+        <div class="k">母带规格</div>
+        <div class="v">1080p · 24fps</div>
+        <div class="d">精确 576 帧 / 24.000s / H.264 CRF 14 / 0 黑帧</div>
+      </div>
+      <div class="stat">
+        <div class="k">自研国乐与拟音</div>
+        <div class="v">相关度 0.943</div>
+        <div class="d">70 击点对齐 116→137 BPM，477 帧片名大锣</div>
+      </div>
+      <div class="stat">
+        <div class="k">响度标准</div>
+        <div class="v">-14.6 LUFS</div>
+        <div class="d">真峰值 -1.3 dBFS · 48kHz 立体声 AAC</div>
+      </div>
+    </div>
+
+    <section id="downloads">
+      <h2>成片母带与离线复现包（Release v1.0.0）</h2>
+      <div class="dl-grid">
+        <a class="dl-card" href="https://github.com/himing234-collab/china-muse-/releases/download/v1.0.0/China-Muse-v1.0-master-muse-score.mp4">
+          <div>
+            <h3>主成片母带 · 自研配乐版</h3>
+            <p>1920×1080 / 24fps / CRF 14 电影级码率，自研物理建模国乐与 6 处镜内拟音。</p>
+          </div>
+          <div class="dl-meta"><span>MP4 · 101.9 MB</span><span>立即下载 →</span></div>
+        </a>
+        <a class="dl-card" href="https://github.com/himing234-collab/china-muse-/releases/download/v1.0.0/China-Muse-v1.0-web-muse-score.mp4">
+          <div>
+            <h3>Web 高清轻量版</h3>
+            <p>1080p CRF 21 + faststart，兼顾画质与快速传输分享。</p>
+          </div>
+          <div class="dl-meta"><span>MP4 · 24.1 MB</span><span>立即下载 →</span></div>
+        </a>
+        <a class="dl-card" href="https://github.com/himing234-collab/china-muse-/releases/download/v1.0.0/China-Muse-v1.0-master-orig-audio.mp4">
+          <div>
+            <h3>原片音轨对照母带</h3>
+            <p>同一 Muse 画面配原片 V9.14 音轨（音轨遵循 CC BY-NC 4.0，署名非商用）。</p>
+          </div>
+          <div class="dl-meta"><span>MP4 · 101.9 MB</span><span>立即下载 →</span></div>
+        </a>
+        <a class="dl-card" href="https://github.com/himing234-collab/china-muse-/releases/download/v1.0.0/China-Muse-v1.0-assets.zip">
+          <div>
+            <h3>离线可复现全资产包</h3>
+            <p>36 底图 + 24 锁弧首帧 + 22 单镜视频 + 自研 WAV 母带，解压即可本地重渲染。</p>
+          </div>
+          <div class="dl-meta"><span>ZIP · 223.8 MiB</span><span>立即下载 →</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>终版样张与声学验收</h2>
+      <figure class="figure">
+        <img src="images/final-contact-sheet.jpg" alt="全36镜终版成片样张" loading="lazy">
+        <figcaption><span>全 36 镜终版成片样张（72 帧：每镜首帧与镜中帧，黄线为 50.5% 共享弧线）</span><span>点击放大查看</span></figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="images/audio-compare.png" alt="自研配乐与原片声学对比" loading="lazy">
+        <figcaption><span>自研物理建模国乐 vs 原片 V9.14 声学对比（总包络相关度 0.943，红线为 19.875s / 477 帧片名大锣斩停点）</span><span>点击放大查看</span></figcaption>
+      </figure>
+
+      <details class="gallery">
+        <summary>展开更多：全 36 镜锁弧首帧图集 &amp; 22 镜单镜抽帧审片表</summary>
+        <div class="inner">
+          <figure class="figure"><img src="images/atlas-1.jpg" alt="图集1" loading="lazy"><figcaption><span>全 36 镜图集 1（镜 1–12）</span><span>点击放大</span></figcaption></figure>
+          <figure class="figure"><img src="images/atlas-2.jpg" alt="图集2" loading="lazy"><figcaption><span>全 36 镜图集 2（镜 13–24）</span><span>点击放大</span></figcaption></figure>
+          <figure class="figure"><img src="images/atlas-3.jpg" alt="图集3" loading="lazy"><figcaption><span>全 36 镜图集 3（镜 25–36）</span><span>点击放大</span></figcaption></figure>
+          <figure class="figure"><img src="images/video-qa-sheet.jpg" alt="22镜抽帧审片表" loading="lazy"><figcaption><span>22 镜单镜视频抽帧审片表（每镜 6 帧）</span><span>点击放大</span></figcaption></figure>
+        </div>
+      </details>
+    </section>
+
+    <section id="docs">
+      <h2>完整提示词与工程档案</h2>
+      <div class="doc-list">
+        <a class="doc-item" href="https://github.com/himing234-collab/china-muse-/blob/main/docs/prompts/storyboard-36.md" target="_blank" rel="noopener">
+          36 镜完整分镜与提示词<span>Muse Image 底图 + Muse Video 运动提示词全表</span>
+        </a>
+        <a class="doc-item" href="https://github.com/himing234-collab/china-muse-/blob/main/docs/rhythm-and-sound.md" target="_blank" rel="noopener">
+          全片剪辑节奏图与声场表<span>36 镜切点密度、三层声场、呼吸位与混音规范</span>
+        </a>
+        <a class="doc-item" href="https://github.com/himing234-collab/china-muse-/blob/main/docs/orig-motion-analysis.md" target="_blank" rel="noopener">
+          原片 36 镜光流动态实测<span>逐镜运动量级校准依据</span>
+        </a>
+        <a class="doc-item" href="https://github.com/himing234-collab/china-muse-/blob/main/china-v5-claude/audio/build_muse_score.py" target="_blank" rel="noopener">
+          自研国乐与拟音合成代码<span>纯 Python + NumPy/SciPy 24 秒母带源码</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>MIT License · Copyright (c) 2026 zahT3 · 基于 <a href="https://github.com/zahT3/china" target="_blank" rel="noopener">zahT3/china</a> 复刻，字幕与剪法出处见上游 README。</div>
+    <div>片尾保留原作者署名 @zahT3 · 原片音轨对照版遵循 CC BY-NC 4.0</div>
+  </footer>
+</div>
+
+<div class="lightbox" id="lightbox" aria-hidden="true"><img id="lb-img" src="" alt=""></div>
+
+<script>
+const SHOTS = [
+  [1,"长城满月",0,55,"v"],[2,"窗花锦鲤",55,80,"v"],[3,"拉坯",80,105,"v"],[4,"窑火",105,130,"v"],
+  [5,"扎染布",130,155,"v"],[6,"千里江山图",155,167,"v"],[7,"活字字盘",167,179,"v"],[8,"黄山云海",179,191,"v"],
+  [9,"罗盘",191,204,"v"],[10,"玉璧",204,216,"s"],[11,"画像砖驿马",216,229,"v"],[12,"剔红",229,241,"s"],
+  [13,"拓片",241,254,"s"],[14,"铜锣",254,266,"v"],[15,"围棋落子",266,279,"v"],[16,"天眼 FAST",279,303,"v"],
+  [17,"团扇",303,316,"s"],[18,"浑仪线稿",316,322,"s"],[19,"浑仪",322,328,"s"],[20,"青花盘",328,353,"v"],
+  [21,"墨",353,365,"v"],[22,"斜拉桥",365,376,"v"],[23,"堂鼓",376,390,"v"],[24,"油纸伞",390,401,"v"],
+  [25,"热像紫砂壶",401,413,"v"],[26,"打铁花",413,424,"v"],[27,"龙袍",424,430,"s"],[28,"舞龙",430,435,"s"],
+  [29,"敦煌",435,440,"s"],[30,"翠竹",440,445,"s"],[31,"熊猫",445,451,"s"],[32,"小笼包",451,456,"s"],
+  [33,"青瓷",456,461,"s"],[34,"戏冠",461,466,"s"],[35,"天宫",466,477,"v"],[36,"梯田·片名",477,576,"v"]
+];
+const TITLES = [
+  ["There’s", 279, 328],
+  ["more to", 328, 376],
+  ["discover", 376, 477],
+  ["China", 477, 576]
+];
+
+const player = document.getElementById("player");
+const grid = document.getElementById("shot-grid");
+const elShot = document.getElementById("cur-shot");
+const elName = document.getElementById("cur-name");
+const elTitle = document.getElementById("cur-title");
+const elTime = document.getElementById("cur-time");
+const elNote = document.getElementById("track-note");
+const pills = [];
+
+SHOTS.forEach(([n, name, a, b, k]) => {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "shot-pill " + (k === "v" ? "vid" : "still");
+  btn.innerHTML = `<span><span class="num">${String(n).padStart(2,"0")}</span> ${name}</span><span class="kind">${k === "v" ? "视" : "静"}</span>`;
+  btn.title = `镜 ${n} ${name} (${(a/24).toFixed(2)}s – ${(b/24).toFixed(2)}s)`;
+  btn.addEventListener("click", () => {
+    player.currentTime = a / 24 + 0.005;
+    player.play().catch(() => {});
+  });
+  grid.appendChild(btn);
+  pills.push(btn);
+});
+
+let lastIdx = -1;
+function syncUI() {
+  const t = player.currentTime || 0;
+  const f = Math.min(575, Math.max(0, Math.floor(t * 24)));
+  elTime.textContent = `${t.toFixed(2).padStart(5,"0")}s / 24.00s`;
+  let idx = SHOTS.findIndex(([,,a,b]) => f >= a && f < b);
+  if (idx < 0) idx = SHOTS.length - 1;
+  if (idx !== lastIdx) {
+    if (lastIdx >= 0) pills[lastIdx].classList.remove("active");
+    pills[idx].classList.add("active");
+    elShot.textContent = String(SHOTS[idx][0]).padStart(2, "0");
+    elName.textContent = SHOTS[idx][1];
+    lastIdx = idx;
+  }
+  const hit = TITLES.find(([,a,b]) => f >= a && f < b);
+  elTitle.textContent = hit ? `“${hit[0]}”` : "";
+}
+player.addEventListener("timeupdate", syncUI);
+player.addEventListener("seeked", syncUI);
+syncUI();
+
+// 无缝 A/B 切音轨（保持当前播放时间与状态）
+document.querySelectorAll(".tab").forEach(tab => {
+  tab.addEventListener("click", () => {
+    if (tab.classList.contains("active")) return;
+    document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+    tab.classList.add("active");
+    const wasPlaying = !player.paused;
+    const savedTime = player.currentTime;
+    player.src = tab.dataset.src;
+    elNote.textContent = "当前音轨：" + tab.dataset.label;
+    player.addEventListener("loadedmetadata", function onMeta() {
+      player.removeEventListener("loadedmetadata", onMeta);
+      player.currentTime = Math.min(savedTime, player.duration || 24);
+      if (wasPlaying) player.play().catch(() => {});
+    });
+    player.load();
+  });
+});
+
+// 图片灯箱放大
+const lb = document.getElementById("lightbox");
+const lbImg = document.getElementById("lb-img");
+document.querySelectorAll(".figure img").forEach(img => {
+  img.addEventListener("click", () => {
+    lbImg.src = img.src;
+    lbImg.alt = img.alt;
+    lb.classList.add("open");
+    lb.setAttribute("aria-hidden", "false");
+  });
+});
+lb.addEventListener("click", () => {
+  lb.classList.remove("open");
+  lb.setAttribute("aria-hidden", "true");
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") lb.classList.remove("open");
+});
+</script>
+</body>
+</html>

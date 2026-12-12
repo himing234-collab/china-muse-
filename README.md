@@ -1,5 +1,7 @@
 # 《China》复刻 · Muse 全流程版（china-muse-）
 
+> **在线观看成片（GitHub Pages · 支持自研国乐版 / 原片音轨版无缝 A/B 切换与 36 镜时间轴跳转）**：[https://himing234-collab.github.io/china-muse-/](https://himing234-collab.github.io/china-muse-/)
+
 > 基于 [zahT3/china](https://github.com/zahT3/china)（MIT 许可）按 `AGENTS.md` 完整复刻与重构。  
 > 剪法与 `There’s / more to / discover` 标题节奏借自 Anthropic 的 Opus 5.5 发布片（原片说明见 [docs/upstream/README.md](docs/upstream/README.md)）。
 
@@ -130,3 +132,4 @@ ffmpeg -y -i out/r1-silent.mp4 -i audio/out/china_muse_score_v1.wav ^
 - 本仓库代码沿用原仓库 **MIT License**（`Copyright (c) 2026 zahT3`）。
 - 片尾保留原作者署名 `@zahT3`；发布与二次分发请注明「基于 [zahT3/china](https://github.com/zahT3/china)」。
 - Release 中的 `China-Muse-v1.0-master-orig-audio.mp4` 所含原片音轨遵循原片 **CC BY-NC 4.0**（署名、非商业用途）；`China-Muse-v1.0-master-muse-score.mp4` 与 `China-Muse-v1.0-web-muse-score.mp4` 使用的是本仓库 `build_muse_score.py` 生成的自研音轨。
+
