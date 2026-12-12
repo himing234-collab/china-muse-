@@ -1,0 +1,30 @@
+{
+ "v98_go": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "gen/first/v98_go.png",
+  "prompt": "A hand comes down from the top of the frame into the softly blurred background, holding a white Go stone between the tips of the index and middle fingers in the traditional way, and places it firmly on an empty intersection of the wooden Go board beside the three stones already there, then lifts away and leaves the frame upward. The three stones already on the board and the huge black stone in the foreground do not move. The focus stays where it is: the foreground stone's rim sharp, the board softly out of focus. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real-time natural motion, real physics, photographic realism, keep every detail of the first frame."
+ },
+ "v98_fast": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "gen/first/v98_fast.png",
+  "prompt": "Morning mist drifts slowly between the karst peaks behind the giant radio telescope and across the far rim of the dish; thin veils of cloud move from left to right and the soft light on the peaks shifts gently. The feed cabin suspended above the dish glides very slowly along its cables. The telescope's reflector panels, the ring truss and the peaks themselves stay exactly as they are. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real-time natural motion, real physics, photographic realism, keep every detail of the first frame."
+ },
+ "v98_window": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "gen/first/v98_window.png",
+  "prompt": "Behind the translucent window paper the soft shadows of bare tree branches sway gently in a light wind, and the early sunlight on the paper slowly grows brighter and warmer. The red paper-cut carp pasted on the paper stays flat and still, its thin paper edges catching the light. The window lattice does not move. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real-time natural motion, real physics, photographic realism, keep every detail of the first frame."
+ },
+ "v99_indigo": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "plates9/ind2_d_framed.png",
+  "prompt": "Fast macro time-lapse. The indigo stain keeps soaking outward through the wet white cotton by capillary action, and it visibly grows during the shot: its feathered edge advances steadily across the weave, the blue fingers lengthening along the warp and weft threads and new ones forming between them, while the cloth just behind the front deepens from pale blue to deep indigo. All of this happens inside the fabric, in the flat plane of the cloth, like ink soaking into blotting paper: nothing rises above the surface, no fibres, threads, tendrils or droplets stand up or curl, and the cloth itself does not move or wrinkle. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Physically real, photographic realism, keep every detail of the first frame."
+ }
+}

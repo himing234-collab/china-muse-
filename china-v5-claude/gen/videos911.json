@@ -1,0 +1,16 @@
+{
+ "v911_type": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "gen/first/v911_type.png",
+  "prompt": "The round wooden type table turns slowly and steadily about its own centre, like a lazy Susan: the rows of carved type blocks glide from right to left along the curve of the rim at an even speed, new blocks coming in from the right edge. The rim of the table keeps exactly the same curve and stays at exactly the same height in the frame. The blocks keep their shape and their characters; nothing is added, nothing morphs. The wall behind stays still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real-time natural motion, real physics, photographic realism."
+ },
+ "v911_luo": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "gen/first/v911_luo.png",
+  "prompt": "The round compass disc turns slowly and steadily about its own centre: the rings of Chinese characters glide from left to right along the curve of the edge at an even speed, while the small magnetic needle in the glass well at the centre holds its direction and trembles slightly. The edge of the disc keeps exactly the same curve and stays at exactly the same height in the frame. The characters keep their shapes; nothing is added, nothing morphs. The wall behind stays still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real-time natural motion, real physics, photographic realism."
+ }
+}

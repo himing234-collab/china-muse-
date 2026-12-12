@@ -1,0 +1,9 @@
+{
+ "v910_fast": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "gen/stills910/fastfix_a.png",
+  "prompt": "Morning mist drifts slowly between the karst peaks behind the giant radio telescope; thin veils of cloud move from left to right and the soft light on the peaks shifts gently. The feed cabin hangs still in the air from its six taut steel cables, swaying almost imperceptibly. The six lattice towers, the cables, the reflector panels, the ring truss and the peaks themselves stay exactly as they are; nothing is added and nothing disappears. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real-time natural motion, real physics, photographic realism, keep every detail of the first frame."
+ }
+}

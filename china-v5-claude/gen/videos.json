@@ -1,0 +1,58 @@
+{
+ "v01_wall_moon": {
+  "duration": 4,
+  "prompt": "The tiny figure carrying the glowing red paper lantern walks slowly to the right along the top of the Great Wall, the lantern swinging gently in the hand. Thin mist drifts slowly through the dark valley below. The full moon and the ridge stay still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Natural real-time motion, real physics, photographic realism, keep every detail of the first frame.",
+  "image": "gen/first/v01_wall_moon.png",
+  "resolution": "1080p"
+ },
+ "v03_wheel": {
+  "duration": 4,
+  "prompt": "The potter's wheel turns steadily, so the wet porcelain clay dome spins in place; the two clay-covered hands press gently and smooth the crown of the clay, slip glistening on the turning surface. The white wall behind stays still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Natural real-time motion, real physics, photographic realism, keep every detail of the first frame.",
+  "image": "gen/first/v03_wheel.png",
+  "resolution": "1080p"
+ },
+ "v04_kiln": {
+  "duration": 4,
+  "prompt": "Flames roar and flicker inside the kiln's brick arch, tongues of fire licking upward, embers glowing and pulsing, a few sparks drifting. The bricks stay perfectly still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Natural real-time motion, real physics, photographic realism, keep every detail of the first frame.",
+  "image": "gen/first/v04_kiln.png",
+  "resolution": "1080p"
+ },
+ "v05_tea": {
+  "duration": 4,
+  "prompt": "A steady thin stream of golden tea keeps pouring from above into the centre of the white bowl; the tea surface ripples outward from where the stream lands and light steam rises. The bowl stays still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Natural real-time motion, real physics, photographic realism, keep every detail of the first frame.",
+  "image": "gen/first/v05_tea.png",
+  "resolution": "1080p"
+ },
+ "v07_huangshan": {
+  "duration": 4,
+  "prompt": "Time-lapse of clouds: white clouds flow quickly around the base of the granite dome and thin wisps stream past its flanks from left to right. The rock and the lone pine on top stay perfectly still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Natural real-time motion, real physics, photographic realism, keep every detail of the first frame.",
+  "image": "gen/first/v07_huangshan.png",
+  "resolution": "1080p"
+ },
+ "v_drum": {
+  "duration": 4,
+  "prompt": "The drummer lifts both wooden drumsticks and strikes the centre of the old drumhead hard, together, twice: on each hit the hide ripples and a small puff of dust jumps up from the skin, and the sticks bounce back up. Real-time speed, strong natural rhythm. The drum itself does not move. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Natural real-time motion, real physics, photographic realism, keep every detail of the first frame.",
+  "image": "gen/first/v_drum.png",
+  "resolution": "1080p"
+ },
+ "v_title": {
+  "duration": 5,
+  "prompt": "The tiny farmer in the conical hat walks slowly to the right along the top of the curved dyke, with a natural gait. Soft ripples move across the flooded paddies and the mist drifts slowly in the distance. Everything else stays still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Natural real-time motion, real physics, photographic realism, keep every detail of the first frame.",
+  "image": "gen/first/v_title.png",
+  "resolution": "1080p"
+ },
+ "v_horse": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "gen/first/v_horse.png",
+  "prompt": "The painted horse and its rider come alive as 2D hand-painted animation: the horse gallops in place at full speed, its four legs reaching out and folding under in a clear, fast gallop cycle, mane and tail streaming, the rider bobbing with each stride. The horse stays at the same place above the curved red-ochre ground band, hooves skimming its top edge. Keep exactly the same loose black ink outlines, flat red-ochre washes and cracked whitewashed plaster texture; flat 2D painting, not 3D, no new objects. The camera is locked off: no camera movement, no zoom, no pan, no cut."
+ },
+ "v_umbrella": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "gen/first/v_umbrella.png",
+  "prompt": "A real red oil-paper umbrella is held by someone below the frame and twirled around its own central shaft: the whole canopy spins steadily about the shaft, so the dark bamboo ribs sweep sideways across the translucent red paper and the small knot at the top of the canopy stays fixed at the centre. The sunlight behind the canopy and the flat teal wall stay completely still. Real-time, physically correct rotation, real photograph, keep every detail of the first frame. The camera is locked off: no camera movement, no zoom, no pan, no cut."
+ }
+}

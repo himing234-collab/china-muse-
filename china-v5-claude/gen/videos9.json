@@ -1,0 +1,58 @@
+{
+ "v9_huangshan": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "plates9/hs2_c.png",
+  "prompt": "Time-lapse of the sea of clouds: the white clouds flow slowly from left to right around the feet of the granite peaks, and thin wisps drift through the gaps between the peaks. The peaks, the rock and the pines stay perfectly still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real photographic time-lapse, real physics, photographic realism, keep every detail of the first frame."
+ },
+ "v9_terrace": {
+  "model": "doubao-seedance-2-0-260128",
+  "resolution": "1080p",
+  "duration": 5,
+  "image": "plates9/tr_d.png",
+  "prompt": "The small farmer in the conical hat walks slowly and steadily to the right along the narrow earth dyke, with a natural, relaxed gait; his reflection in the water moves with him. Faint ripples cross the flooded paddies and the morning mist drifts slowly over the upper terraces. Everything else stays still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real-time natural motion, real physics, photographic realism, keep every detail of the first frame."
+ },
+ "v9_umbrella_turn": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "gen/first/v9_umbrella_turn.png",
+  "prompt": "The red oil-paper umbrella turns slowly and steadily about its own central shaft, as if twirled by a hand below the frame: the bamboo ribs and the tied rib tips sweep sideways around the centre of the canopy, which is below the bottom edge of the frame, and the polygon rim stays in the same place. The teal wall and the sunlight stay still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real-time, physically correct rotation, photographic realism, keep every detail of the first frame."
+ },
+ "v9b_huangshan": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "gen/first/v9b_huangshan.png",
+  "prompt": "Time-lapse of the sea of clouds: the white clouds flow slowly from left to right around the foot of the mountain and thin wisps drift up past the cliffs. The mountain, the rock and the trees stay perfectly still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real photographic time-lapse, real physics, photographic realism, keep every detail of the first frame."
+ },
+ "v9b_terrace": {
+  "model": "doubao-seedance-2-0-260128",
+  "resolution": "1080p",
+  "duration": 5,
+  "image": "gen/first/v9b_terrace.png",
+  "prompt": "The small farmer in the conical hat walks slowly and steadily to the right along the narrow dyke at the rim of the top terrace, with a natural, relaxed gait; his reflection in the water moves with him. Faint ripples cross the flooded terraces and the pink morning mist drifts slowly above the hill. Everything else stays still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real-time natural motion, real physics, photographic realism, keep every detail of the first frame."
+ },
+ "v9c_terrace": {
+  "model": "doubao-seedance-2-0-260128",
+  "resolution": "1080p",
+  "duration": 5,
+  "image": "gen/first/v9c_terrace.png",
+  "prompt": "The small farmer in the conical hat keeps walking slowly and steadily to the right along the thin earth dyke, toward the right edge of the frame, with a natural, relaxed gait; his upside-down reflection in the still water below moves with him, step for step. The clouds reflected in the water drift very slowly, faint ripples cross the water, and the pink morning mist drifts slowly over the terraces beyond the dyke. Everything else stays still. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Real-time natural motion, real physics, photographic realism, keep every detail of the first frame."
+ },
+ "v95_indigo": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "plates9/ind_a_framed.png",
+  "prompt": "The deep indigo dye keeps slowly soaking upward into the dry white cotton by capillary action: the blue front creeps up through the fibres, the glowing fibre tips at the front turn blue one after another, feathering along the threads, as in a real macro time-lapse. The cloth does not move. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Physically real, photographic realism, keep every detail of the first frame."
+ },
+ "v96_indigo": {
+  "model": "doubao-seedance-2-0-mini-260615",
+  "resolution": "720p",
+  "duration": 4,
+  "image": "plates9/ind2_d_framed.png",
+  "prompt": "The indigo stain keeps spreading slowly outward through the wet cotton by capillary action: its feathered edge creeps forward along the threads inside the weave, flat in the fabric, as in a real macro time-lapse. The cloth does not move and nothing rises from it. The camera is locked off on a tripod: no camera movement, no zoom, no pan, no cut. Physically real, photographic realism, keep every detail of the first frame."
+ }
+}
